@@ -1,0 +1,23 @@
+{
+    "namespace": "org.apache",
+    "type" : "record",
+    "name" : "a6_kafka_export",
+    "fields" : [ 
+        {
+            "name" : "ESINDEX",
+            "type" : "string"
+        }, 
+        {
+            "name" : "DSID",
+            "type" : "string"
+        }, 
+        {
+            "name" : "SHUTIN_REASON_ID_2",
+            "type" : "string"
+        }, 
+        {
+            "name" : "ESID",
+            "type" : "string"
+        }
+    ]
+}

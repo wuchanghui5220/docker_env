@@ -1,0 +1,19 @@
+{
+    "namespace": "company.schema",
+    "type" : "record",
+    "name" : "logstream",
+    "fields" : [ 
+        {
+            "name" : "timestamp",
+            "type" : "long"
+        }, 
+        {
+            "name" : "message",
+            "type" : "string"
+        }, 
+        {
+            "name" : "source",
+            "type" : "string"
+        } 
+    ]
+}
